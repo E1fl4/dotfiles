@@ -2,7 +2,7 @@
 
 
 
-sudo pacman -S --needed base-devel git stow zsh ttf-meslo-nerd neovim npm unzip python-pipx imagemagick awww rofi waybar swaync firefox man-db
+sudo pacman -S --needed base-devel git stow zsh ttf-meslo-nerd neovim npm unzip python-pipx imagemagick awww rofi waybar swaync firefox man-db qt6ct hyprpolkitagent
 git clone https://github.com/E1fl4/dotfiles.git ~/.dotfiles
 git clone https://github.com/E1fl4/nvim-config.git ~/.dotfiles/.config/nvim
 git clone --depth=1 https://github.com/romkatv/powerlevel10k.git ~/.powerlevel10k

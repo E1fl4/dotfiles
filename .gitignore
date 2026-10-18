@@ -9,6 +9,10 @@
 .config/gh/
 .config/GitHub\ Desktop/
 .config/go/
+.config/kdeglobals
+.config/kiorc
+.config/kservicemenurc
+.config/ktrashrc
 .config/kwalletrc
 .config/mimeapps.list
 .config/mirage/
