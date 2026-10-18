@@ -34,6 +34,7 @@ hl.on("hyprland.start", function ()
     hl.exec_cmd("swaync")
     hl.exec_cmd("awww-daemon")
     hl.exec_cmd("waybar")
+    hl.exec_cmd("systemctl --user start hyprpolkitagent")
     hl.exec_cmd(terminal .. " zsh -i -c 'sleep 2 && wp; exec zsh'", { workspace = "10 silent" })
 end)
 
@@ -256,6 +257,7 @@ hl.bind("CTRL + ALT + MINUS", hl.dsp.exec_cmd(terminal))
 hl.bind("CTRL + ALT + B",     hl.dsp.exec_cmd(browser))
 hl.bind("SUPER + C",          hl.dsp.window.close())
 hl.bind("ALT + Q",            hl.dsp.window.close())
+hl.bind("SUPER + RETURN",     hl.dsp.window.fullscreen())
 hl.bind("SUPER + M",          hl.dsp.exec_cmd("command -v hyprshutdown >/dev/null 2>&1 && hyprshutdown || hyprctl dispatch 'hl.dsp.exit()'"))
 hl.bind("SUPER + E",          hl.dsp.exec_cmd(fileManager))
 hl.bind("SUPER + V",          hl.dsp.window.float({ action = "toggle" }))
@@ -406,4 +408,13 @@ hl.window_rule({
 
     move  = "20 monitor_h-120",
     float = true,
+})
+
+
+-- Xwayland fix
+
+hl.config({
+    xwayland = {
+        force_zero_scaling = true
+    }
 })
