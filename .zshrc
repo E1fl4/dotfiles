@@ -35,7 +35,7 @@ bindkey "^[[1;3C" forward-word
 alias wp="./Scripts/awww_randomize.sh Pictures/Wallpapers"
 alias skipwp="./Scripts/skip_wallpaper.sh Pictures/Wallpapers &> /dev/null"
 alias hf="hyfetch"
-alias hfsize="hyprctl dispatch 'hl.dsp.window.resize({ x=1160, y=665 })' &> /dev/null && clear" # MesloLGMNFM-Regular (13pt)
+alias hfsize="hyprctl dispatch 'hl.dsp.window.resize({ x=1160, y=710 })' &> /dev/null && clear" # MesloLGMNFM-Regular (13pt)
 # alias hfsize="hyprctl dispatch 'hl.dsp.window.resize({ x=897, y=540 })' &> /dev/null && clear" # MesloLGMNFM-Regular (11pt)
 alias resize1="hyprctl dispatch 'hl.dsp.window.resize({ x=1, y=330 })' &> /dev/null && clear"
 alias ff="fastfetch"
