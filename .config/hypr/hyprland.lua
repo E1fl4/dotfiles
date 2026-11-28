@@ -414,6 +414,12 @@ hl.window_rule({
 })
 
 
+hl.workspace_rule({
+    workspace = "name:U",
+    layout = "scrolling"
+})
+
+
 -- Xwayland fix
 
 hl.config({
