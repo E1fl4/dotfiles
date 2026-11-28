@@ -276,8 +276,18 @@ hl.bind("SUPER + right",      hl.dsp.focus({ direction = "right" }))
 hl.bind("SUPER + up",         hl.dsp.focus({ direction = "up" }))
 hl.bind("SUPER + down",       hl.dsp.focus({ direction = "down" }))
 
-hl.bind("SUPER + H",          hl.dsp.focus({ direction = "left" }))
-hl.bind("SUPER + L",          hl.dsp.focus({ direction = "right" }))
+hl.bind("SUPER + H", function ()
+    if hl.get_active_workspace().tiled_layout == "scrolling"
+    then hl.dispatch(hl.dsp.layout("focus left"))
+    else hl.dispatch(hl.dsp.focus({ direction = "left" }))
+    end
+end)
+hl.bind("SUPER + L", function ()
+    if hl.get_active_workspace().tiled_layout == "scrolling"
+    then hl.dispatch(hl.dsp.layout("focus right"))
+    else hl.dispatch(hl.dsp.focus({ direction = "right" }))
+    end
+end)
 hl.bind("SUPER + K",          hl.dsp.focus({ direction = "up" }))
 hl.bind("SUPER + J",          hl.dsp.focus({ direction = "down" }))
 
