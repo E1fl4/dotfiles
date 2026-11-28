@@ -114,6 +114,10 @@ button:hover {
     transition: all .3s;
 }
 
+#battery {
+    margin-right: 3px;
+}
+
 /* menu { */
 
 /* } */

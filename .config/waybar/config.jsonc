@@ -23,6 +23,7 @@
         "pulseaudio",
         "network",
         // "power-profiles-daemon",
+        "battery",
         "clock"
         // "cpu",
         // "memory",
@@ -195,5 +196,10 @@
     //    }
         "on-click": "reboot",
         "on-click-right": "systemctl soft-reboot"
+    },
+    "battery": {
+        "format": "{capacity}% {icon}",
+        "format-charging": "{capacity}% {icon}󱐋",
+        "format-icons": ["󰁺", "󰁻", "󰁼", "󰁽", "󰁾", "󰁿", "󰂀", "󰂁", "󰂂", "󰁹"]
     }
 }
