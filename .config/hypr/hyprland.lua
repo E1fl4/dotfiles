@@ -248,9 +248,9 @@ hl.device({
 })
 
 
----------------------
----- KEYBINDINGS ----
----------------------
+------------------
+---- KEYBINDS ----
+------------------
 
 -- Example binds, see https://wiki.hypr.land/Configuring/Basics/Binds/ for more
 hl.bind("Pause",              hl.dsp.exec_cmd("swaync-client -t -sw"))
