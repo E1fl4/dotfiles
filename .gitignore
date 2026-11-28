@@ -18,6 +18,7 @@
 .config/mirage/
 .config/mozilla/
 .config/mpd/
+.config/Mullvad\ VPN/
 .config/nvim/
 .config/Olympus/
 .config/ow-electron/
